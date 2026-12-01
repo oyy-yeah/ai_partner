@@ -1,4 +1,5 @@
 # ai_partner
+> 简单的ai聊天demo
 
 > 配置依赖 openai和streamlit
 
@@ -11,6 +12,4 @@ DEEPSEEK_API_KEY="sk-....."
 ```
 
 > 启动命令
-
-
 `streamlit run .\ai_partner.py`
